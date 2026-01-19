@@ -1,0 +1,349 @@
+:root {
+  --font-family: "Poppins", sans-serif;
+  --second-family: "PT Sans", sans-serif;
+  --primaryColor: #Fc0;
+  --textColor: #353535;
+}
+
+h1,h2,h3,h4,h5,h6,ul,ol,p,span {
+  margin: 0;
+  padding: 0;
+}
+
+ul,ol {
+  list-style: none;
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--textColor);
+}
+a{
+  text-decoration: none;
+  display:inline-block;
+  color:inherit;
+}
+
+
+/* ...........................Common CSS End Here............................... */
+
+
+#myMenu ul li a {
+  
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 200%;
+  color:var(--textColor);
+  padding: 18px 28px 5px;
+  border-bottom: 1px solid transparent;
+}
+
+#myMenu ul li .active,
+#myMenu ul li a :hover{
+  border-color: var(--textColor);
+}
+
+@media (min-width :320px) and (max-width : 575px) {
+  #myMenu ul li a{
+    border: none;
+  
+  }
+#myMenu ul li .active{
+  color : var(--primaryColor)
+}
+} 
+
+h5{
+  padding: 119px 38px 0 19px;
+  
+  color: var(--textColor);
+  display: inline-block;
+}
+
+.img-fluid{
+  width: 615px;
+  height: 623px;
+  padding-top: 82px;
+  padding-left: 70px;
+}
+
+h1{
+  padding-top: 19px;
+  padding-bottom: 21px;
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 64px;
+  color: #353535;
+}
+
+p{
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  color: #353535;
+}
+
+iconify-icon{
+  vertical-align: middle;
+}
+
+.btn{
+  margin-top: 53px;
+  background-color:var(--primaryColor);
+  padding: 16px 80px 17px 45px;
+  border-radius: 20px;
+  display:inline-block;
+  justify-content: center;
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 180%;
+  color: #fff;
+
+
+}
+.icon2{
+  vertical-align: middle;
+}
+
+.btn2{
+  
+  padding: 12px 20px;
+  color:var(--textColor);
+  border-radius: 20px;
+  border-color: var(--textColor);
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 180%;
+  border: 1px solid #000;
+  border-radius: 20px;
+  width: 209px;
+  height: 69px;
+  transform: translatey(26px);
+  margin-left: 40px;
+}
+
+h4{
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color:var(--textColor);
+  margin-top: 65px;
+}
+
+.follow{
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 42px;
+  align-items: center;
+ 
+}
+.follow h4{
+  font-family: var(--font-family);
+  font-weight: 500;
+  font-size: 22px;
+  line-height: 180%;
+  color: var(--textColor);
+}
+
+.follow a{
+   display:inline-block;
+   margin-top: 70px;
+   margin-right: 19px;
+   
+}
+
+/* ---------------------------     About    ---------------------------------- */
+
+#About{
+  border: 1px solid #fed62a;
+  background-color: #FED62A;
+  width: 1520px;
+  height: 556px; 
+  margin-top: 188px;
+  
+  
+} 
+
+#About img{
+  margin-top: 25px;
+  width: 516px;
+  height: 530px;
+  
+  
+}
+
+#About h2{
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 50px;
+  color:var(--textColor);
+  margin-top: 76px;
+  
+}
+
+#About p{
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 190%;
+  color: var(--textColor);
+  margin-top: 26px;
+}
+
+#About a{
+  border: 1px solid #000;
+  border-radius: 20px;
+  width: 171px;
+  height: 66px;  
+  text-align: center;
+  margin-top: 45px;
+  line-height: 65px;
+
+}
+
+
+/* -------------------------------------- Card Box Start-------------------------------- */
+
+
+
+section .contain{
+  border-radius: 20px;
+  fill: #fff;
+  box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+}
+
+
+section .heading1{
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 180%;
+  color: #353535; 
+  ;
+  
+}
+
+section .para1{
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  color: #7a7a7a; 
+  margin-top: 20px;
+}
+
+section .contain3{
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+}
+
+section .contain3{
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+  margin-left: 40px;
+}
+ section .contain3{
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+ }
+
+section .heading2{
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 180%;
+  text-align: center;
+  color: #353535;
+ }
+
+section .para2{
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  text-align: center;
+  color: #7a7a7a;  
+  margin-top: 20px;
+  margin-right: 110px;
+ }
+
+section .contain5{
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+ }
+
+section .contain5{
+  border-radius: 20px;
+  width: 350px;
+  height: 367px;
+  margin-left: auto;
+ }
+
+section .heading3{
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 22px;
+  line-height: 180%;
+  text-align: center;
+  color: #353535;  
+}
+
+section .para3{
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 190%;
+  text-align: center;
+  color: #7a7a7a; 
+  margin-right: 100px;
+  margin-top: 20px; 
+}
+/* ------------------------   card end--------------- */
+
+/* -------------------------------  Branding Start  ------------------- */
+
+.navbar-brand-btn{
+  border-radius: 30px;
+  width: 1320px;
+  height: 473px;
+  background-image: linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+} 
+
+.navbar-brand-btn .product-design{
+  width: 516px;
+  height: 461px;
+  margin-top: 18px;
+} 
+
+.navbar-brand-btn h2{
+  font-family: var(--second-family);
+  font-weight: 700;
+  font-size: 44px;
+  color: #353535;
+  /* margin-top: 30px;
+  padding-right: 50px; */
+}
+
+.navbar-brand-btn p{
+  font-family: var(--font-family);
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 190%;
+  color: #353535;
+
+}
+
+.navbar-brand-btn .heading-btn{
+  padding: 30px;
+  margin-left: auto;
+  margin-bottom: 50px;
+}
+
